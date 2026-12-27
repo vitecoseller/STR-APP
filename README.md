@@ -6,16 +6,27 @@
 </p>
 
 <p align="center">
+  <a href="#baixar"><b>Baixar</b></a> &nbsp;·&nbsp;
   <a href="#o-que-ele-faz">O&nbsp;que&nbsp;ele&nbsp;faz</a> &nbsp;·&nbsp;
   <a href="#telas">Telas</a> &nbsp;·&nbsp;
   <a href="#como-usar">Como&nbsp;usar</a> &nbsp;·&nbsp;
-  <a href="#antes-de-aplicar">Antes&nbsp;de&nbsp;aplicar</a> &nbsp;·&nbsp;
-  <a href="#baixar"><b>Baixar</b></a>
+  <a href="#antes-de-aplicar">Antes&nbsp;de&nbsp;aplicar</a>
 </p>
 
 <br>
 
 O **STR Core** deixa o Windows 10 pronto para jogar Valorant. Ele lê as peças do seu PC, mostra o que dá para melhorar e aplica só o que você ligar. O valor original de cada ajuste fica guardado, então dá para voltar atrás quando quiser.
+
+> **Placas de vídeo:** até o momento, trabalhamos somente com placas **NVIDIA**. O suporte a placas **AMD** vai chegar em futuras atualizações.
+
+## Baixar
+
+<p align="center">
+  <a href="#baixar"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/imagens/baixar-completo-escuro.png"><img src=".github/imagens/baixar-completo-claro.png" alt="STR Core completo: o app inteiro, para quem vai instalar do zero. Em breve." width="400"></picture></a>
+  <a href="#baixar"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/imagens/baixar-update-escuro.png"><img src=".github/imagens/baixar-update-claro.png" alt="STR UPDATE: atualiza o app que você já tem, sem instalar de novo. Em breve." width="400"></picture></a>
+</p>
+
+O **STR UPDATE** é um executável que atualiza o programa sem precisar instalar o app de novo. Os dois downloads saem em breve e vão ficar em [Releases](https://github.com/vitecoseller/STR-APP/releases).
 
 ## O que ele faz
 
@@ -58,15 +69,12 @@ O app tem dois níveis. O **Competitivo** é para quem joga todo dia e usa o PC 
 
 - Windows 10 22H2, 64 bits
 - Conta de administrador
-- Placa NVIDIA para os ajustes de vídeo e overclock
-
-## Baixar
-
-As versões e atualizações ficam em [Releases](https://github.com/vitecoseller/STR-APP/releases). A primeira sai em breve.
+- Placa de vídeo NVIDIA (AMD em futuras atualizações)
+- Processador Intel ou AMD
 
 <br>
 
 <p align="center">
   <sub>© 2026 STR Core. Todos os direitos reservados.<br>
-  Projeto independente, sem ligação com Riot Games, NVIDIA ou Microsoft.</sub>
+  Projeto independente, sem ligação com Riot Games, NVIDIA, AMD ou Microsoft.</sub>
 </p>
