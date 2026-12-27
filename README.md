@@ -26,7 +26,7 @@ O **STR Core** deixa o Windows 10 pronto para jogar Valorant. Ele lê as peças 
   <a href="#baixar"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/imagens/baixar-update-escuro.png"><img src=".github/imagens/baixar-update-claro.png" alt="STR UPDATE: atualiza o app que você já tem, sem instalar de novo. Em breve." width="400"></picture></a>
 </p>
 
-O **STR UPDATE** é um executável que atualiza o programa sem precisar instalar o app de novo. Os dois downloads saem em breve e vão ficar em [Releases](https://github.com/vitecoseller/STR-APP/releases).
+O **STR UPDATE** é um executável que atualiza o programa sem precisar instalar o app de novo. Ele sai em breve e vai ficar em [Releases](https://github.com/vitecoseller/STR-APP/releases).
 
 ## O que ele faz
 
