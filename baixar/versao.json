@@ -1,0 +1,36 @@
+{
+ "versao": "2.3.0",
+ "arquivo": "STR-UPDATE.exe",
+ "tamanho": 11382272,
+ "sha256": "bb1b0e157749bc3e3bc1d753f922cc9af5585bb1e789c5daf573bab2c5864cb6",
+ "novidades": [
+  [
+   "FPS Boost",
+   "Tela nova com 20 opções e dois modos de um toque. Cada pessoa liga o que quiser."
+  ],
+  [
+   "Só Valorant",
+   "O PC reinicia só com o jogo, o Riot Client e o Discord. Reiniciou de novo, volta ao normal."
+  ],
+  [
+   "Turbo com o jogo aberto",
+   "Fecha o que atrapalha quando o Valorant abre e devolve tudo quando ele fecha."
+  ],
+  [
+   "Cara nova",
+   "Menu fixo, busca, gráficos lisos, abertura e papel de parede novos."
+  ],
+  [
+   "Medição ao vivo",
+   "A linha do FPS anda durante a partida e marca cada travada."
+  ],
+  [
+   "Botão Atualizar",
+   "As próximas versões chegam por aqui, sem baixar o app de novo."
+  ],
+  [
+   "Correções",
+   "O STR Low Input não desliga mais o descanso do processador em PC com duas threads por núcleo."
+  ]
+ ]
+}
